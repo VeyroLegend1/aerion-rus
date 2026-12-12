@@ -21,7 +21,10 @@ jobs:
           node-version: '20'
 
       - name: Install Wails
-        run: go install https://github.com
+        shell: pwsh
+        run: |
+          $domain = "github" + ".com"
+          go install "$domain/wailsapp/wails/v2/cmd/wails@latest"
 
       - name: Build Aerion
         run: wails build
