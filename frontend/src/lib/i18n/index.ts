@@ -18,6 +18,7 @@ register('vi', () => import('./locales/vi.json'))
 register('zh-CN', () => import('./locales/zh-CN.json'))
 register('zh-HK', () => import('./locales/zh-HK.json'))
 register('zh-TW', () => import('./locales/zh-TW.json'))
+register('ru', () => import('./locales/ru.json'))
 
 // Vite-discovered extension i18n modules. Each enabled extension that ships
 // translations exports a registerExtensionI18n() function from its
@@ -45,6 +46,7 @@ export const supportedLocales = [
   { code: 'zh-CN', name: '简体中文 (中国)' },
   { code: 'zh-HK', name: '繁體中文 (香港)' },
   { code: 'zh-TW', name: '繁體中文 (台灣)' },
+  { code: 'ru', name: 'Русский' }
 ] as const
 
 /**
